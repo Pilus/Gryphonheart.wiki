@@ -3,16 +3,16 @@ GHI v.2.0 includes a lot of changes in the GHI releated API available to the ite
 The following functions is available:
 
 ## Contents
-1. Actions
-2. Texture Animation
-3. Misc
-4. Classes
-5. Game World Data
-6. Container
-7. Stack
-8. Dynamic action
-9. Modify Item
-10. API Example
+1. [[Actions|API#actions]]
+2. [[Texture Animation|API#texture-animation]]
+3. [[Misc|API#misc]]
+4. [[Classes|API#classes]]
+5. [[Game World Data|API#game-world-data]]
+6. [[Container|API#container]]
+7. [[Stack|API#stack]]
+8. [[Dynamic action|API#dynamic action]]
+9. [[Modify Item|API#modify-item]]
+10. [[API Example|API#api-example]]
 
 ## Actions
 Action api rev 991
