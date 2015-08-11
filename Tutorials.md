@@ -4,5 +4,5 @@ These guides can help you with the standard usage of GHI.
 * [[Trading an item]]
 
 # Advanced Use
-* [[Creating advanced items]]
+* [[Creating advanced items|Dynamic actions]]
 * [[Using attributes]]
