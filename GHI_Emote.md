@@ -29,17 +29,21 @@ GHI_Emote has 1 required argument and 3 optional arguments.
 </ul>
 
 ### Example:
-   `GHI_Emote(""wave"",0);`
+>   `GHI_Emote(""wave"",0);`
 
 This script should cause you to wave.
 
-   `if  UnitExists(""target"") then`
-     `GHI_Emote(""waves eagerly at %t."",5);`
-   `else`
-     `GHI_Emote(""waves eagerly."",5);`
-   `end`
+>   `if  UnitExists(""target"") then`
+
+>     `GHI_Emote(""waves eagerly at %t."",5);`
+
+>   `else`
+
+>     `GHI_Emote(""waves eagerly."",5);`
+
+>   `end`
 
 This script checks if you are targeting then does a custom emote after a wait of 5 seconds.
-   `GHI_Emote(""presses a few buttons on his %L"")`
+>   `GHI_Emote(""presses a few buttons on his %L"")`
 
 This script will replace %L with the item's name and do this emote with no delay.
