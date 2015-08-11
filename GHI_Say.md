@@ -5,7 +5,7 @@ GHI_Say(text, delay[, evtManualItemGuid])
 ## Arguments:
 
 GHI_Say has 2 required arguments and 1 optional argument.
-----
+
 <dl>
 <dt>text
 <dd>''(String)''
