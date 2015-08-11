@@ -133,7 +133,7 @@ There are a number of functions for these two objects. There are two basic kinds
 
 which got the following functions:
 
-Modify Item API: Item Info
+[[Modify Item API: Item Info]]
 * .DisplayItemTooltip
 * .GetAuthorInfo
 * .GetCooldown
@@ -149,7 +149,8 @@ Modify Item API: Item Info
 * .IsCopyable
 * .IsEditable
 * .IsOnCooldown
-Modify Item API: Edit Item
+
+[[Modify Item API: Edit Item]]
 
 * .AddSimpleAction
 * .IncreaseVersion
