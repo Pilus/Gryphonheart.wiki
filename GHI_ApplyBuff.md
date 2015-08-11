@@ -52,12 +52,12 @@ GHI_ApplyBuff(name, text, texture, untilCancelled, filter, debuffType, duration,
 </ul>
 ## Example:
 
-  `local buffName = ""Awesome!""`
+  `local buffName = "Awesome!"`
 
-  `local buffText = ""You are imbued with the power of pure awesomeness. Rock on man!""`
+  `local buffText = "You are imbued with the power of pure awesomeness. Rock on man!"`
 
-  `local buffIcon = ""Interface\\ICONS\\Ability_Mage_FieryPayback""`
+  `local buffIcon = "Interface\\ICONS\\Ability_Mage_FieryPayback"`
 
-  `GHI_ApplyBuff(buffName, buffText, buffIcon, true, ""Helpful"", ""Magic"", 0, true, false, 1, 0, 0,1)` 
+  `GHI_ApplyBuff(buffName, buffText, buffIcon, true, "Helpful", "Magic", 0, true, false, 1, 0, 0,1)` 
 
 This script creates a buff of ""Awesome!"" on the player.
