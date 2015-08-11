@@ -127,7 +127,7 @@ The dyn functions are only available to scripts executing inside a dynamic actio
 ## Modify Item
 Modify item api of rev 1005
 
-Modify Item API is used for Creation and Editing of an item within a script. GHI_CreateItem and GHI_EditItem both returns an item object.
+Modify Item API is used for Creation and Editing of an item within a script. [[GHI_CreateItem|Modify_Item]] and [[GHI_EditItem|Modify_Item]] both returns an item object.
 
 There are a number of functions for these two objects. There are two basic kinds of these: Item Info and Item Modification.
 
