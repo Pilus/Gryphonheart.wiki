@@ -102,27 +102,27 @@ Container api of rev 990
 Stack api of rev 990
 
 The stack API gives information about the current executing item.
-* stack.ChangeInstanceAmount(amount)
-* stack.GetAmount()
-* stack.GetAttribute(attributeName, itemInstanceIndex)
-* stack.GetContainerGuid()
-* stack.GetContainerSlot()
-* stack.GetInstanceAmount([number])
-* stack.GetInstanceCount()
-* stack.GetItemGuid()
-* stack.GetPosition()
-* stack.SetAttribute(attributeName, value, itemInstanceIndex)
-* stack.SetInstanceAmount(amount[, number])
+* [[stack.ChangeInstanceAmount]](amount)
+* [[stack.GetAmount]]()
+* [[stack.GetAttribute]](attributeName, itemInstanceIndex)
+* [[stack.GetContainerGuid]]()
+* [[stack.GetContainerSlot]]()
+* [[stack.GetInstanceAmount]]([number])
+* [[stack.GetInstanceCount]]()
+* [[stack.GetItemGuid]]()
+* [[stack.GetPosition]]()
+* [[stack.SetAttribute]](attributeName, value, itemInstanceIndex)
+* [[stack.SetInstanceAmount]](amount[, number])
 
 ## Dynamic action
 Dynamic action api of rev 990
 
 The dyn functions are only available to scripts executing inside a dynamic action.
-* dyn.GetCurrentPort()
-* dyn.GetInput(inputGuid)
-* dyn.SetOutput(outputGuid,value)
-* dyn.SetPortInFunction(portGuid,func)
-* dyn.TriggerOutPort(portGuid)
+* [[dyn.GetCurrentPort]]()
+* [[dyn.GetInput]](inputGuid)
+* [[dyn.SetOutput]](outputGuid,value)
+* [[dyn.SetPortInFunction]](portGuid,func)
+* [[dyn.TriggerOutPort]](portGuid)
 
 ## Modify Item
 Modify item api of rev 1005
