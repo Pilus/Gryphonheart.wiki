@@ -27,5 +27,5 @@ GHI_RemoveBuff has 2 required arguments and 2 optional arguments.
 </ul>
 
 ## Example:
-  `GHI_RemoveBuff("Hallucinogenic Poison","Harmful",2,5)`
+>  `GHI_RemoveBuff("Hallucinogenic Poison","Harmful",2,5)`
 This script removes two stacks of Hallucinogenic Poison debuff after 5 seconds have passed.
