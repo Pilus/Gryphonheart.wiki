@@ -3,11 +3,11 @@
 GHI_Load(index)
 
 ## Arguments:
-GHI_Load() has one required argument. This API call requires a variable saved by [[GHI_Save()]]
+GHI_Load() has one required argument. This API call requires a variable saved by [[GHI_Save]]()
 <dl>
 <dt>index
 <dd>''String''
-<dd>This string is the name of a variable you saved previously with [[GHI_Save()]]. This variable is saved even after log out. So be very careful what you name your variables.
+<dd>This string is the name of a variable you saved previously with [[GHI_Save]](). This variable is saved even after log out. So be very careful what you name your variables.
 </dl>
 
 
