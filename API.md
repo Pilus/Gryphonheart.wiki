@@ -174,4 +174,4 @@ which got the following functions:
 Here we will list more complicated API examples with extensive commenting for you to learn from and use.
 
 * Gnomish Raffle Machine
-In order to demonstrate many functions of the API and to assist in an event on the Earthen Ring server, we present this Gnomish Raffle Machine for you to learn from.
+In order to demonstrate many functions of the API and to assist in an event on the Earthen Ring server, we present this [[Gnomish Raffle Machine]] for you to learn from.
