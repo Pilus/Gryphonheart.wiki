@@ -20,8 +20,8 @@ None
 
 ## Example:
 
-  `local sound = "sound\\music\\zonemusic\\northrend\\northrendtransport\\nr_northrendtransportgeneralday"`
+>  `local sound = "sound\\music\\zonemusic\\northrend\\northrendtransport\\nr_northrendtransportgeneralday"`
 
-  `GHI_PlaySound(sound,10)`
+>  `GHI_PlaySound(sound,10)`
 
 This script plays the specified sound after a 10 second delay.
