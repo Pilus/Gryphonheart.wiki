@@ -77,5 +77,3 @@ GHI GenerateExportCode(itemGuid, amount, scriptBefore, req, scriptAfter, contain
 > 
 
 > `GHI_GenerateExportCode("12346xc0", 1, scriptBefore, req, scriptAfter)`
-
-> `
