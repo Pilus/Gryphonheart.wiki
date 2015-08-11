@@ -62,19 +62,19 @@ GHI GenerateExportCode(itemGuid, amount, scriptBefore, req, scriptAfter, contain
 
 > `		local scriptAfter = "";`
 
-> ``
+> 
 
 > `--change the creator to importing user`
 
 > `scriptAfter = scriptAfter .. " G_Import.item.creater = UnitName(\"player\");"`
 
-> ``
+> 
 
 > `-- also change ID`
 
 > `scriptAfter = scriptAfter .. " G_Import.ID = GHI_GUID().MakeGUID();"`
 
-> ``
+> 
 
 > `GHI_GenerateExportCode("12346xc0", 1, scriptBefore, req, scriptAfter)`
 
