@@ -21,9 +21,11 @@ GHI_Emote has 1 required argument and 1 optional argument.
 </ul>
 
 ## Example:
-  `if GHI_CountBuffs("Drunk") then`
-    `print("You've had too many drinks already")`
-  `end`
+>  `if GHI_CountBuffs("Drunk") then`
+
+>    `print("You've had too many drinks already")`
+
+>  `end`
 
 This script checks if you have the buff called Drunk and if you do it prints a message saying you are drunk.
 
