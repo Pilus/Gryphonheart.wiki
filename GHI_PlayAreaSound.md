@@ -23,7 +23,8 @@ None
 
 ## Example:
 
-  `local sound = "sound\\music\\zonemusic\\northrend\\northrendtransport\\nr_northrendtransportgeneralday";`
-  `GHI_PlayAreaSound(sound, 20, 10);`
+>  `local sound = "sound\\music\\zonemusic\\northrend\\northrendtransport\\nr_northrendtransportgeneralday";`
+
+>  `GHI_PlayAreaSound(sound, 20, 10);`
 
 This script plays the specified sound in a 20 meter / yard radius after a 10 second delay.
