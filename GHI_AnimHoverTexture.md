@@ -57,4 +57,4 @@ None
 
 > 
 
-> `GHI_AnimHoverTexture(texture,effectDuration,startingColor,endingColor)
+> `GHI_AnimHoverTexture(texture,effectDuration,startingColor,endingColor)`
