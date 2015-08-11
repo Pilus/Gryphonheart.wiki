@@ -24,5 +24,6 @@ GHI_Say has 2 required arguments and 1 optional argument.
 </ul>
 
 ## Example:
-  `GHI_Say(""Hello Azeroth!"",3);`
+>  `GHI_Say(""Hello Azeroth!"",3);`
+
 This script should cause you to say ""Hello Azeroth!"" after a 3 second wait.
