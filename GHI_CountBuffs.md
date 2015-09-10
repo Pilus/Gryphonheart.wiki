@@ -4,7 +4,7 @@ GHI_CountBuffs(name, unit)
 
 ## Arguments:
 
-GHI_Emote has 1 required argument and 1 optional argument.
+GHI_CountBuffs has 1 required argument and 1 optional argument.
 
 <dl>
 <dt>name
